@@ -41,3 +41,13 @@ a {
 .logo span {
   color: var(--rojo);
 }
+
+nav a {
+  margin-left: 20px;
+  padding-bottom: 4px;
+}
+
+nav a:hover,
+nav a.active {
+  border-bottom: 2px solid var(--rojo);
+}
