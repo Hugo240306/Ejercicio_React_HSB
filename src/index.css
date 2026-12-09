@@ -134,3 +134,24 @@ nav a.active {
   font-weight: bold;
   margin-bottom: 12px;
 }
+
+.tabla-scroll {
+  overflow-x: auto;
+  margin-bottom: 24px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 12px;
+  text-align: left;
+  border-bottom: 1px solid var(--gris);
+}
+
+th {
+  background: var(--gris);
+}
