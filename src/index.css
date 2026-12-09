@@ -166,3 +166,32 @@ th {
   cursor: pointer;
   margin: 0 8px;
 }
+
+.formulario {
+  display: flex;
+  flex-direction: column;
+  max-width: 500px;
+  gap: 8px;
+}
+
+.formulario input,
+.formulario textarea {
+  padding: 10px;
+  border: 1px solid var(--gris);
+  border-radius: 4px;
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.formulario .boton {
+  margin-top: 12px;
+  align-self: flex-start;
+}
+
+.error {
+  color: var(--rojo);
+}
+
+.ok {
+  color: #4caf50;
+}
