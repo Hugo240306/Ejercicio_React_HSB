@@ -8,24 +8,25 @@ function Inicio() {
         <p>Guantes, sacos, protecciones y todo el material de boxeo que necesitas.</p>
         <Link className="boton" to="/productos">Ver productos</Link>
       </section>
-            <section className="contenedor">
+
+      <section className="contenedor">
         <h2>Categorías</h2>
         <div className="rejilla">
-          <article className="tarjeta">
+          <Link className="tarjeta enlace-tarjeta" to="/productos?categoria=guantes">
             <div className="imagen">🥊</div>
             <h3>Guantes</h3>
             <p>Entrenamiento y combate.</p>
-          </article>
-          <article className="tarjeta">
+          </Link>
+          <Link className="tarjeta enlace-tarjeta" to="/productos?categoria=sacos">
             <div className="imagen">🎯</div>
             <h3>Sacos</h3>
             <p>Pesados, de pie y de velocidad.</p>
-          </article>
-          <article className="tarjeta">
+          </Link>
+          <Link className="tarjeta enlace-tarjeta" to="/productos?categoria=protecciones">
             <div className="imagen">🛡️</div>
             <h3>Protecciones</h3>
             <p>Cascos, bucales y espinilleras.</p>
-          </article>
+          </Link>
         </div>
       </section>
     </main>

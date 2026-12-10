@@ -220,3 +220,7 @@ th {
   background: var(--rojo);
   border-color: var(--rojo);
 }
+
+.enlace-tarjeta {
+  display: block;
+}
