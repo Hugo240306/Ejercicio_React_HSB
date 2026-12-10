@@ -195,3 +195,28 @@ th {
 .ok {
   color: #4caf50;
 }
+
+.filtros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 24px;
+}
+
+.filtro {
+  background: var(--gris);
+  color: var(--blanco);
+  border: 1px solid var(--gris);
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.filtro:hover {
+  border-color: var(--rojo);
+}
+
+.filtro.activo {
+  background: var(--rojo);
+  border-color: var(--rojo);
+}
