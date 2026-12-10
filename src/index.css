@@ -249,3 +249,27 @@ th {
   margin: 12px 0;
   font-size: 1.2rem;
 }
+
+
+.tarjeta .foto {
+  display: block;
+  width: 100%;
+  height: 190px;
+  object-fit: contain;
+  object-position: center;
+  background: #eeeeee;
+  padding: 12px;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.enlace-tarjeta .foto {
+  height: 170px;
+}
+
+@media (max-width: 600px) {
+  .tarjeta .foto {
+    height: 180px;
+  }
+}
+

@@ -13,17 +13,17 @@ function Inicio() {
         <h2>Categorías</h2>
         <div className="rejilla">
           <Link className="tarjeta enlace-tarjeta" to="/productos?categoria=guantes">
-            <div className="imagen">🥊</div>
+            <img className="foto" src="/img/guantes.png" alt="Guantes" />
             <h3>Guantes</h3>
             <p>Entrenamiento y combate.</p>
           </Link>
           <Link className="tarjeta enlace-tarjeta" to="/productos?categoria=sacos">
-            <div className="imagen">🎯</div>
+            <img className="foto" src="/img/saco.png" alt="Sacos" />
             <h3>Sacos</h3>
             <p>Pesados, de pie y de velocidad.</p>
           </Link>
           <Link className="tarjeta enlace-tarjeta" to="/productos?categoria=protecciones">
-            <div className="imagen">🛡️</div>
+            <img className="foto" src="/img/casco.png" alt="Protecciones" />
             <h3>Protecciones</h3>
             <p>Cascos, bucales y espinilleras.</p>
           </Link>

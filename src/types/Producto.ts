@@ -4,6 +4,6 @@ export interface Producto {
   id: number
   nombre: string
   precio: number
-  emoji: string
+  imagen: string
   categoria: Categoria
 }

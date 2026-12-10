@@ -10,7 +10,7 @@ function TarjetaProducto({ producto }: Props) {
 
   return (
     <article className="tarjeta">
-      <div className="imagen">{producto.emoji}</div>
+      <img className="foto" src={producto.imagen} alt={producto.nombre} />
       <h3>{producto.nombre}</h3>
       <p className="precio">{producto.precio.toFixed(2)} €</p>
       <button className="boton" onClick={() => agregar(producto)}>
