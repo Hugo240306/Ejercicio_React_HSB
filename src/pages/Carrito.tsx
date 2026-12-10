@@ -1,8 +1,28 @@
+import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import { useCarrito } from '../context/useCarrito'
+import FormularioPago from '../components/FormularioPago'
 
 function Carrito() {
-  const { items, total, eliminar, cambiarCantidad } = useCarrito()
+  const { items, total, eliminar, cambiarCantidad, vaciar } = useCarrito()
+  const [pagando, setPagando] = useState(false)
+  const [pedidoRealizado, setPedidoRealizado] = useState(false)
+
+  const terminarPedido = () => {
+    vaciar()
+    setPagando(false)
+    setPedidoRealizado(true)
+  }
+
+  if (pedidoRealizado) {
+    return (
+      <main className="contenedor">
+        <h1>¡Pedido realizado!</h1>
+        <p className="ok">Gracias por tu compra.</p>
+        <Link className="boton" to="/productos">Seguir comprando</Link>
+      </main>
+    )
+  }
 
   if (items.length === 0) {
     return (
@@ -66,6 +86,14 @@ function Carrito() {
           </tfoot>
         </table>
       </div>
+
+      {!pagando && (
+        <button className="boton" onClick={() => setPagando(true)}>
+          Finalizar compra
+        </button>
+      )}
+
+      {pagando && <FormularioPago onPagar={terminarPedido} />}
     </main>
   )
 }

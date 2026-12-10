@@ -236,3 +236,16 @@ th {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.5);
   z-index: 1000;
 }
+
+.formulario select {
+  padding: 10px;
+  border: 1px solid var(--gris);
+  border-radius: 4px;
+  background: var(--negro);
+  color: var(--blanco);
+}
+
+.resumen-pago {
+  margin: 12px 0;
+  font-size: 1.2rem;
+}
