@@ -60,11 +60,21 @@ nav a.active {
   color: #aaa;
 } 
 
+
 .hero {
   text-align: center;
-  padding: 90px 20px;
-  background: linear-gradient(135deg, var(--negro), var(--gris));
+  padding: 120px 20px;
+  min-height: 440px;
+
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)),
+    url('/img/banner1.jpeg');
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
 }
+
 
 .hero h1 {
   font-size: 2.6rem;
