@@ -1,10 +1,18 @@
-import { useState } from 'react'
+import { useRef, useState } from 'react'
 import type { ReactNode } from 'react'
 import type { Producto } from '../types/Producto'
 import { CarritoContext, type ItemCarrito } from './CarritoContext'
 
 function CarritoProvider({ children }: { children: ReactNode }) {
   const [items, setItems] = useState<ItemCarrito[]>([])
+  const [aviso, setAviso] = useState('')
+  const temporizador = useRef<number | undefined>(undefined)
+
+  const mostrarAviso = (texto: string) => {
+    setAviso(texto)
+    window.clearTimeout(temporizador.current)
+    temporizador.current = window.setTimeout(() => setAviso(''), 2500)
+  }
 
   const agregar = (producto: Producto) => {
     setItems((prev) => {
@@ -16,6 +24,7 @@ function CarritoProvider({ children }: { children: ReactNode }) {
       }
       return [...prev, { producto, cantidad: 1 }]
     })
+    mostrarAviso(`${producto.nombre} añadido al carrito`)
   }
 
   const eliminar = (id: number) => {
@@ -29,12 +38,23 @@ function CarritoProvider({ children }: { children: ReactNode }) {
     )
   }
 
+  const vaciar = () => setItems([])
+
   const total = items.reduce((suma, i) => suma + i.producto.precio * i.cantidad, 0)
   const totalArticulos = items.reduce((suma, i) => suma + i.cantidad, 0)
 
   return (
     <CarritoContext.Provider
-      value={{ items, agregar, eliminar, cambiarCantidad, total, totalArticulos }}
+      value={{
+        items,
+        agregar,
+        eliminar,
+        cambiarCantidad,
+        vaciar,
+        total,
+        totalArticulos,
+        aviso,
+      }}
     >
       {children}
     </CarritoContext.Provider>

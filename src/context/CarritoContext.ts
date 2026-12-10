@@ -11,8 +11,10 @@ export interface CarritoContextType {
   agregar: (producto: Producto) => void
   eliminar: (id: number) => void
   cambiarCantidad: (id: number, cantidad: number) => void
+  vaciar: () => void
   total: number
   totalArticulos: number
+  aviso: string
 }
 
 export const CarritoContext = createContext<CarritoContextType | undefined>(undefined)
